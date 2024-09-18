@@ -2,19 +2,17 @@
 using namespace std;
 
 int main(){
-    cout<<"alphabetic diamond";
+    cout<<"alphabetic diamond: "<<endl;
 
     int n;
     cout<<"enter number: ";
     cin>>n;
     cout<<"\n";
-    char ch='A';
-    // cout<<x<<endl;
-    for(int i=1;i<=n;i++){
-        for(int j=0;j<i;j++){
-            cout<<char(ch+j);
-        }
+    int sum = 0;
+    for(int i = 1;i<=n;i++){
+        sum+=i;
     }
-
+    cout<<sum<<"\n";
+    
     return 0;
 }
