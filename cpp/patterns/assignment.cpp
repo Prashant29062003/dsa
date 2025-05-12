@@ -253,27 +253,37 @@ int diamond(int n)
     
 }
 
+
+// 
+//     *       *       *       *       * 
+//   *   *   *   *   *   *   *   *   *   
+// *       *       *       *       *     
 int wavePattern(int n){
     int num = n/3;
-    for (int i = 0; i < num; i++)
-    {
-        for (int j = 0; j < num - i - 1; j++)
+    for (int i = 1; i <= num; ++i) {
+        for (int j = 1; j <= 2*n +1; j++)
         {
-            cout<< " ";
+            if((i+j)%4 == 0 || (i == 2 && j % 4 == 0) ) {
+                cout<< "* ";
+            }else{
+                cout<< "  ";
+            }
+
         }
-        cout<< "*";
-        for (int j = 0; j < num - i; j++)
-        {
-            cout<< " ";
-        }
-        cout<< endl;
         
+
+        
+
+
+        // Move to the next line
+        cout << endl;
     }
+
     
 }
 int main()
 {
-    int n = 4;
+    int n = 9;
 
     // square_1(n);
     // square_aplhabet(n);
