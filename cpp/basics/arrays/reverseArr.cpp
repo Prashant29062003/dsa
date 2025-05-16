@@ -17,9 +17,11 @@ int twoPointer(int arr[], int size){
     while(fElem < lElem)
     {
         // swap number
-        int temp = arr[fElem];
-        arr[fElem] = arr[lElem];
-        arr[lElem] = temp;
+        // int temp = arr[fElem];
+        // arr[fElem] = arr[lElem];
+        // arr[lElem] = temp;
+
+        swap(arr[fElem], arr[lElem]);
 
         fElem++;
         lElem--;
