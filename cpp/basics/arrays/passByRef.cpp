@@ -9,7 +9,7 @@ void showArr(int arr[], int size){
     cout<< endl;
 }
 
-void chnageArr(int arr[], int size){
+void changeArr(int arr[], int size){
     cout<< "array: ";
     showArr(arr, size);
     for (int i = 0; i < size; i++)
@@ -25,6 +25,7 @@ int main()
 {
     int arr[] = {1,2,3};
 
-    chnageArr(arr,3);
+    changeArr(arr,3);
+    showArr(arr,3);
     return 0;
 }
