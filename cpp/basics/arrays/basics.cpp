@@ -1,6 +1,14 @@
 #include<iostream>
 using namespace std;
 
+int totalMarks(int marks[], int size){
+    int total = 0;
+
+    for(int i = 0;i< size;i++){
+        total += marks[i];
+    }
+    return total;
+}
 
 int main()
 {
@@ -30,7 +38,9 @@ int main()
         cout<< marks[i] << "\t";
     }
 
-    
+    int total = totalMarks(marks,size);
+
+    cout << "\ntotal marks: "<< total<<endl;
     
     
     return 0;
