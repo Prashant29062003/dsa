@@ -3,14 +3,14 @@
 using namespace std;
 
 // brute force 
-vector<int> pairSum(vector<int>& nums, int tar){
+vector<int> pairSum(vector<int>& nums, int target){
     int n = nums.size();
     vector<int> ans;
     for (int i = 0; i < n; i++)
     {
         for (int j = i+1; j < n; j++)
         {
-            if(nums[i] + nums[j] == tar ){
+            if(nums[i] + nums[j] == target ){
                 ans.push_back(i);
                 ans.push_back(j);
                 return ans;
@@ -29,7 +29,7 @@ int main()
     // ===> (arr[0] + arr[1]) = 9
 
     // brute force
-    int n =5, tar = 9;
+    int n =5, target = 9;
     vector<int> ans;
     // must be in sorted order
     int arr[n] = {2,7,11,15};
@@ -37,7 +37,7 @@ int main()
     {
         for (int j = i+1; j < n; j++)
         {
-            if(arr[i] + arr[j] == tar){
+            if(arr[i] + arr[j] == target){
                 cout<< "("<< i << "," << j << ")";
             }
         }
@@ -45,7 +45,7 @@ int main()
     }
     
     vector<int> vec = {2,7,11,15};
-    vector<int> pairAns = pairSum(vec,tar);
+    vector<int> pairAns = pairSum(vec,target);
     cout<< "("<< pairAns[0] << "," << pairAns[1] << ")";
 
 

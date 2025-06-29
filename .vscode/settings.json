@@ -1,5 +1,10 @@
 {
-    "files.associations": {
-        "iomanip": "cpp"
-    }
+  "files.associations": {
+    "iomanip": "cpp",
+    "iostream": "cpp",
+    "ostream": "cpp",
+    "ctime": "cpp",
+    "algorithm": "cpp",
+    "iterator": "cpp"
+  }
 }
