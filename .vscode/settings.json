@@ -5,6 +5,8 @@
     "ostream": "cpp",
     "ctime": "cpp",
     "algorithm": "cpp",
-    "iterator": "cpp"
+    "iterator": "cpp",
+    "xlocale": "cpp",
+    "xstring": "cpp"
   }
 }

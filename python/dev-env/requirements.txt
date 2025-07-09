@@ -1,0 +1,6 @@
+# Core dependencies
+# requests==2.31.0
+
+# Data analysis libraries
+# pandas==2.2.2
+# numpy==1.26.4 # Used for numerical operations

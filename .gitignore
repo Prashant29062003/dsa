@@ -1,1 +1,7 @@
 .vscode/settings.json
+
+# Virtual environment
+venv/
+.venv/
+env/
+myVenv
