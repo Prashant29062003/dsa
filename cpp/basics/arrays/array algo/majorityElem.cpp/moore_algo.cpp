@@ -3,6 +3,8 @@
 using namespace std;
 // Driver function
 
+// Moore's majority voting
+
 int majorityElem(vector<int>& nums){
     int freq = 0, ans = 0;
     for(int num : nums){
