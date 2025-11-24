@@ -26,10 +26,10 @@ public class ArrToLL{
     private static void displayLL(Node head){
         Node temp = head;
         while(temp != null){
-            if(temp.next != null){
-                System.out.print(temp.data + " -> ");
-            }
             System.out.print(temp.data);
+            if(temp.next != null){
+                System.out.print(" -> ");
+            }
             temp = temp.next;
         }
     }
@@ -64,6 +64,26 @@ public class ArrToLL{
         temp.next = null;
         return head;
     }
+    private static Node deleteKthElem(Node head, int k){
+        if(head == null) return head;
+        if(k == 1){
+            Node temp = head;
+            head = head.next;
+            return head;
+        }
+        Node temp = head; Node prev = null;
+        int count = 0;
+        while(temp != null){
+            count++;
+            if(count == k){
+                prev.next = prev.next.next;
+                break;
+            }
+            prev = temp;
+            temp = temp.next;
+        }
+        return head;
+    }
     public static void main(String[] args){
         int[] arr = {29, 2, 3, 4, 5};
         Node head = ArrToAll(arr);
@@ -76,12 +96,17 @@ public class ArrToLL{
         int key = 3;
         System.out.println("Element " + key + " exists: " + elementExists(head, key));
 
-        System.out.println("Deleting head...");
-        head = deleteHead(head);
-        displayLL(head);
+        // System.out.println("Deleting head...");
+        // head = deleteHead(head);
+        // displayLL(head);
 
-        System.out.println("\nDeleting tail...");
-        head = deleteTail(head);    
+        // System.out.println("\nDeleting tail...");
+        // head = deleteTail(head);    
+        // displayLL(head);
+
+        int k = 2;
+        System.out.println("\nDeleting " + k +" position element...");
+        head = deleteKthElem(head, k);    
         displayLL(head);
     }
 }

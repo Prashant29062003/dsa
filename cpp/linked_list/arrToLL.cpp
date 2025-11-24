@@ -79,6 +79,28 @@ Node* deleteTail(Node* head){
     temp->next = NULL;
     return head;
 }
+Node* deleteKthElement(Node* head, int k){
+    if(head == NULL) return head;
+    if(k == 1) {
+        Node* temp = head;
+        head = head->next;
+        delete temp;
+        return head;
+    }
+    Node* temp = head; Node* prev = NULL;
+    int count = 0;
+    while(temp){
+        count++;
+        if(count == k){
+            prev->next = prev->next->next;
+            delete temp;
+            break;
+        }
+        prev = temp;
+        temp = temp->next;
+    }
+    return head;
+}
 int main() {
     vector<int> arr = {1,2,3,4,5};
     Node* head = ArrToLL(arr);
@@ -98,12 +120,17 @@ int main() {
     displayLL(head);
     cout<< "\nLength of LL is: " << lengthOfLL(head) << endl;
 
-    cout<< "Delete first node: " << endl;
-    head = removeNode(head);
+    // cout<< "Delete first node: " << endl;
+    // head = removeNode(head);
+    // displayLL(head);
+
+    // cout<< "\nDelete last node: " << endl;
+    // head = deleteTail(head);
+    // displayLL(head);
+    
+    cout<< "\nDelete kth node: " << endl;
+    head = deleteKthElement(head, 3);
     displayLL(head);
 
-    cout<< "\nDelete last node: " << endl;
-    head = deleteTail(head);
-    displayLL(head);
     return 0;
 }
