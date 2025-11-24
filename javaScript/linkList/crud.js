@@ -38,7 +38,10 @@ class LinkedList {
     print(){
         let temp = this.head;
         while(temp) {
-            console.log(temp.value + "-> ");
+            console.log(temp.value);
+            if(temp.next){
+                console.log("-> ")
+            }
             temp = temp.next;
         }
     }
@@ -79,3 +82,8 @@ class LinkedList {
     }
 
 }
+
+let myLinkedList = new LinkedList();
+myLinkedList.insertHead("Prashant Kumar");
+myLinkedList.insertAtEnd("The Fool does not belongs to this era.");
+myLinkedList.print();
