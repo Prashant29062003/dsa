@@ -9,5 +9,6 @@ int main()
 
 
     cout << teaPrice << endl;
+    cout << teaGrade << endl;
     return 0;
 }

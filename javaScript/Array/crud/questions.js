@@ -1,0 +1,13 @@
+// 1. TWO SUM
+// Problem: Given array and target, find indices of two numbers that sum to target.
+function twoSum(nums, target){
+    const map = new Map();
+
+    for(let i = 0;i < nums.length; i++){
+        let need = target - nums[i];
+
+        if(map.has(need)) return [map.get(need), i];
+
+        map.set(nums[i], i);
+    }
+}
