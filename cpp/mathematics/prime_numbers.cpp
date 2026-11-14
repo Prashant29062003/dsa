@@ -9,14 +9,12 @@ using namespace std;
 
 // Sieve Eratosthenes algo
 bool isPrimeNumber(int n){
-    if(n == 1){
-        return false;
-    }
-    if(n%2 ==0){
-        return false;
-    }
+    if(n == 1) return false;
+    
+    if(n%2 ==0) return false;
+    
     for(int i = 3;i<=sqrt(n);i++){
-        if(i%)
+        if(i%3 == 0) return false;
     }
 }
 
