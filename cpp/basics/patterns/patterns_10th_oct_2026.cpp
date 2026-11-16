@@ -307,11 +307,5 @@ int main(){
         }
         cout<< endl;
     }
-
-    int x1;
-    cout<< "enter number: ";
-    cin>> x1;
-
-    cout<< x1 << " is the number for testing.";
     return 0;
 }
