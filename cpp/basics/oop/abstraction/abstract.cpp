@@ -29,10 +29,10 @@ class GreenTea: public Tea{
         void serve() override {
             cout<< "Green Tea Served." << endl;
         }
-    };
+};
     
-    class MasalaTea: public Tea{
-        public:
+class MasalaTea: public Tea{
+    public:
         void prepareIngredients() override {
             cout<< "masala and water is ready with green leaves." << endl;
         }

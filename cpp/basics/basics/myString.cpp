@@ -5,7 +5,7 @@ using namespace std;
 
 int main()
 {
-    string favoriteTea = "lemon Tea \n";
+    string favoriteTea = "lemon Tea ";
     string description = "\t -Known as \"best\" tea";
 
     cout << favoriteTea << description << endl;
